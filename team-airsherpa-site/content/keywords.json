@@ -1,0 +1,52 @@
+{
+  "keywords": [
+    {
+      "order": 1,
+      "kw_id": "KW.00",
+      "ja": "VTOL型ドローン",
+      "en": "VTOL Fixed-Wing Drone",
+      "side": "right",
+      "position": 1
+    },
+    {
+      "order": 2,
+      "kw_id": "KW.01",
+      "ja": "物流ドローン",
+      "en": "Logistics Drone",
+      "side": "right",
+      "position": 2
+    },
+    {
+      "order": 3,
+      "kw_id": "KW.02",
+      "ja": "eVTOL",
+      "en": "Electric VTOL",
+      "side": "right",
+      "position": 3
+    },
+    {
+      "order": 4,
+      "kw_id": "KW.03",
+      "ja": "自律飛行",
+      "en": "Autonomous Flight",
+      "side": "left",
+      "position": 4
+    },
+    {
+      "order": 5,
+      "kw_id": "KW.04",
+      "ja": "災害対応",
+      "en": "Disaster Response",
+      "side": "left",
+      "position": 5
+    },
+    {
+      "order": 6,
+      "kw_id": "KW.05",
+      "ja": "社会実装",
+      "en": "Social Implementation",
+      "side": "right",
+      "position": 6
+    }
+  ]
+}

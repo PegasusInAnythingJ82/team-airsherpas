@@ -1,0 +1,30 @@
+{
+  "title_ja": "概要",
+  "title_en": "About",
+  "subtitle": "PROJECT OVERVIEW",
+  "copy_ja": "本プロジェクトは、金沢工業大学 工学部航空宇宙工学科 赤坂剛史研究室を起点として、物流ドローンの研究開発を推進する取り組みです。大型物流ドローンの飛行実験、VTOL型有翼電動ドローンの開発、社会実装に向けた実証と発信を通じ、継続可能な次世代物流インフラの実現を目指します。",
+  "copy_en": "This project promotes logistics drone research and development originating from the Akasaka Takeshi Laboratory. Through flight testing, VTOL fixed-wing electric drone development, and social implementation efforts, it aims to realize sustainable next-generation logistics infrastructure.",
+  "cards": [
+    {
+      "num": "01",
+      "title_ja": "使命",
+      "title_en": "Mission",
+      "body_ja": "物資輸送の高度化と、災害・救助・地域支援への応用を見据えた物流ドローンの実装研究を進めます。",
+      "body_en": "Advance implementation research on logistics drones for improved transportation, disaster response, rescue, and regional support."
+    },
+    {
+      "num": "02",
+      "title_ja": "背景",
+      "title_en": "Background",
+      "body_ja": "赤坂剛史研究室による航空宇宙分野の研究成果を基盤として、実運用につながる開発プロジェクトとして展開しています。",
+      "body_en": "The project builds on aerospace research outcomes from the Akasaka Laboratory and develops them toward practical deployment."
+    },
+    {
+      "num": "03",
+      "title_ja": "方向性",
+      "title_en": "Direction",
+      "body_ja": "研究段階に留まらず、飛行実験・スタートアップ連携・社会実装を含む持続的な展開を重視しています。",
+      "body_en": "The initiative emphasizes sustainable development beyond laboratory research, including flight tests, startup collaboration, and social implementation."
+    }
+  ]
+}

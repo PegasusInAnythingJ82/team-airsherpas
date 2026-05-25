@@ -1,0 +1,166 @@
+backend:
+  name: git-gateway
+  branch: main
+
+site_url: https://team-airsherpa.netlify.app
+logo_url: /assets/img/uploads/
+publish_mode: editorial_workflow
+media_folder: assets/img/uploads
+public_folder: /assets/img/uploads
+locale: ja
+
+collections:
+  - name: hero
+    label: ヒーロー表示
+    delete: false
+    editor:
+      preview: false
+    files:
+      - name: hero
+        label: ヒーロー表示
+        file: content/hero.json
+        format: json
+        fields:
+          - { label: 所属（日本語）, name: subject_ja, widget: string }
+          - { label: Subject (English), name: subject_en, widget: string }
+          - { label: キャッチコピー（日本語）, name: catchcopy_ja, widget: string }
+          - { label: Catchcopy (English), name: catchcopy_en, widget: string }
+          - { label: キャプション, name: caption, widget: string }
+          - { label: リード文（日本語）, name: lead_ja, widget: text }
+          - { label: Lead (English), name: lead_en, widget: text }
+          - { label: 本文（日本語）, name: text_ja, widget: text }
+          - { label: Body (English), name: text_en, widget: text }
+          - { label: サマリー見出し（日本語）, name: summary_card_title_ja, widget: string }
+          - { label: Summary Title (English), name: summary_card_title_en, widget: string }
+          - { label: サマリー本文（日本語）, name: summary_card_body_ja, widget: text }
+          - { label: Summary Body (English), name: summary_card_body_en, widget: text }
+          - label: サマリー箇条書き
+            name: summary_bullets
+            widget: list
+            fields:
+              - { label: 日本語, name: ja, widget: string }
+              - { label: English, name: en, widget: string }
+
+  - name: overview
+    label: プロジェクト概要
+    delete: false
+    editor:
+      preview: false
+    files:
+      - name: overview
+        label: プロジェクト概要
+        file: content/overview.json
+        format: json
+        fields:
+          - { label: セクション名（日本語）, name: title_ja, widget: string }
+          - { label: Section Name (English), name: title_en, widget: string }
+          - { label: サブタイトル, name: subtitle, widget: string }
+          - { label: 概要文（日本語）, name: copy_ja, widget: text }
+          - { label: Overview (English), name: copy_en, widget: text }
+          - label: 3つの説明カード
+            name: cards
+            widget: list
+            fields:
+              - { label: 番号, name: num, widget: string }
+              - { label: 見出し（日本語）, name: title_ja, widget: string }
+              - { label: Title (English), name: title_en, widget: string }
+              - { label: 本文（日本語）, name: body_ja, widget: text }
+              - { label: Body (English), name: body_en, widget: text }
+
+  - name: keywords
+    label: キーワード
+    delete: false
+    editor:
+      preview: false
+    files:
+      - name: keywords
+        label: キーワード
+        file: content/keywords.json
+        format: json
+        fields:
+          - label: キーワード一覧
+            name: keywords
+            widget: list
+            summary: '{{fields.kw_id}} - {{fields.ja}}'
+            fields:
+              - { label: 表示順, name: order, widget: number, value_type: int }
+              - { label: キーワードID, name: kw_id, widget: string }
+              - { label: 日本語, name: ja, widget: string }
+              - { label: English, name: en, widget: string }
+              - label: 配置側
+                name: side
+                widget: select
+                options: ['left', 'right']
+              - { label: 表示位置番号（1-6）, name: position, widget: number, value_type: int }
+
+  - name: members
+    label: メンバー一覧
+    delete: false
+    editor:
+      preview: false
+    files:
+      - name: members
+        label: メンバー一覧
+        file: content/members.json
+        format: json
+        fields:
+          - label: メンバー
+            name: members
+            widget: list
+            summary: '{{fields.role_ja}} / {{fields.name_ja}}'
+            fields:
+              - { label: 表示順, name: order, widget: number, value_type: int }
+              - { label: 役職（日本語）, name: role_ja, widget: string }
+              - { label: Role (English), name: role_en, widget: string }
+              - { label: 氏名（日本語）, name: name_ja, widget: string }
+              - { label: Name (English), name: name_en, widget: string }
+              - { label: 略歴（日本語）, name: bio_ja, widget: text }
+              - { label: Bio (English), name: bio_en, widget: text }
+              - { label: 出典ラベル（日本語）, name: source_label_ja, widget: string, required: false }
+              - { label: Source Label (English), name: source_label_en, widget: string, required: false }
+              - { label: 出典表示名, name: source_text, widget: string, required: false }
+              - { label: 出典URL, name: source_url, widget: string, required: false }
+
+  - name: partners
+    label: パートナー一覧
+    delete: false
+    editor:
+      preview: false
+    files:
+      - name: partners
+        label: パートナー一覧
+        file: content/partners.json
+        format: json
+        fields:
+          - label: パートナー
+            name: partners
+            widget: list
+            summary: '{{fields.order}} - {{fields.name}}'
+            fields:
+              - { label: 表示順, name: order, widget: number, value_type: int }
+              - { label: 団体名, name: name, widget: string }
+              - { label: ロゴ画像URL, name: logo_url, widget: string }
+              - { label: 公式サイトURL, name: website_url, widget: string }
+
+  - name: news
+    label: ニュース・お知らせ
+    delete: false
+    editor:
+      preview: false
+    files:
+      - name: news
+        label: ニュース・お知らせ
+        file: content/news.json
+        format: json
+        fields:
+          - label: ニュース一覧
+            name: news
+            widget: list
+            summary: '{{fields.date}} - {{fields.title_ja}}'
+            fields:
+              - { label: 日付, name: date, widget: datetime, format: 'YYYY-MM-DD', date_format: 'YYYY-MM-DD', time_format: false }
+              - { label: タイトル（日本語）, name: title_ja, widget: string }
+              - { label: Title (English), name: title_en, widget: string }
+              - { label: 本文（日本語）, name: body_ja, widget: text }
+              - { label: Body (English), name: body_en, widget: text }
+              - { label: リンクURL, name: link, widget: string }

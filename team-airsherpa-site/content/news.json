@@ -1,0 +1,28 @@
+{
+  "news": [
+    {
+      "date": "2025-10-23",
+      "title_ja": "川崎・堺スタートアッププログラム採択",
+      "title_en": "Selected for Kawasaki & Sakai Startup Programs",
+      "body_ja": "赤坂剛史教授がKawasaki Startup Gate および Sakai Startup Challenge に採択されました。",
+      "body_en": "Professor Akasaka was selected for the Kawasaki Startup Gate and Sakai Startup Challenge programs.",
+      "link": "https://www.kanazawa-it.ac.jp/kitnews/2025/1023_akasaka.html"
+    },
+    {
+      "date": "2026-03-13",
+      "title_ja": "VTOL型有翼電動ドローン 飛行実験",
+      "title_en": "VTOL Fixed-Wing Electric Drone Flight Test",
+      "body_ja": "VTOL型有翼電動ドローンの飛行試験を実施しました。離陸・水平飛行・着陸を確認しました。",
+      "body_en": "Conducted flight tests of the VTOL fixed-wing electric drone, confirming take-off, level flight, and landing.",
+      "link": "https://www.kanazawa-it.ac.jp/kitnews/2026/0313_akasaka.html"
+    },
+    {
+      "date": "2026-05-01",
+      "title_ja": "SusHi Tech TOKYO 2026にて発表",
+      "title_en": "Presentation at SusHi Tech TOKYO 2026",
+      "body_ja": "東京都主催のグローバルイノベーションカンファレンス「SusHi Tech TOKYO 2026」において、Team-AIRSherpaの取り組みを発表しました。",
+      "body_en": "Team-AIRSherpa presented its initiatives at the Tokyo-hosted global innovation conference 'SusHi Tech TOKYO 2026'.",
+      "link": "https://www.kanazawa-it.ac.jp/kitnews/2026/0501_SusHi_Tech_TOKYO_2026.html"
+    }
+  ]
+}

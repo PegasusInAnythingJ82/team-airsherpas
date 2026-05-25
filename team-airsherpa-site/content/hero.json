@@ -1,0 +1,20 @@
+{
+  "subject_ja": "金沢工業大学 工学部航空宇宙工学科",
+  "subject_en": "Kanazawa Institute of Technology / Department of Aeronautics and Astronautics",
+  "catchcopy_ja": "物を運び、命をつなぎ、100年後も続ける",
+  "catchcopy_en": "Deliver goods, sustain lives, and continue for the next 100 years",
+  "caption": "AKASAKA TAKESHI LABORATORY / TEAM-AIRSHERPA",
+  "lead_ja": "Team-AIRSherpaは、金沢工業大学 工学部航空宇宙工学科 赤坂剛史研究室発の物流ドローン開発プロジェクトです。",
+  "lead_en": "Team-AIRSherpa is a logistics drone development project originating from the Akasaka Takeshi Laboratory at Kanazawa Institute of Technology.",
+  "text_ja": "物流・災害対応・地域課題の解決を見据え、実運用を志向した機体開発、飛行実験、社会実装、事業化の推進に取り組みます。",
+  "text_en": "The project advances aircraft development, flight testing, social implementation, and commercialization for practical use in logistics, disaster response, and regional problem-solving.",
+  "summary_card_title_ja": "プロジェクト概要",
+  "summary_card_title_en": "Project Outline",
+  "summary_card_body_ja": "赤坂剛史研究室は、実運用を目指した小型無人航空機・ヘリコプタ・eVTOL・パラシュート等の研究開発に取り組んでいます。",
+  "summary_card_body_en": "The laboratory conducts research and development on small unmanned aircraft, helicopters, eVTOL, parachutes, and related systems aimed at practical deployment.",
+  "summary_bullets": [
+    {"ja": "物流ドローンの開発推進", "en": "Promotion of logistics drone development"},
+    {"ja": "実運用を見据えた飛行実験", "en": "Flight tests for practical operation"},
+    {"ja": "社会実装・事業化への展開", "en": "Social implementation and commercialization"}
+  ]
+}
